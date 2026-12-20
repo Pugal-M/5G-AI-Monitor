@@ -8,3 +8,4 @@ streamlit>=1.35
 ollama>=0.3
 sentence-transformers>=3.0
 faiss-cpu>=1.8
+fastapi>=0.110.0
